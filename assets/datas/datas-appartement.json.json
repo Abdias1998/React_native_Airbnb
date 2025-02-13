@@ -1,0 +1,233 @@
+[
+    {
+      "id": 1,
+      "cover_image_url": "https://images.pexels.com/photos/19899084/pexels-photo-19899084/free-photo-of-empty-kitchen-interior-with-white-furniture.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "name": "Appartement moderne près du centre-ville",
+      "month_price": 1200,
+      "commodities": [
+        "2 douches",
+        "1 terrasse",
+        "1 niche pour chien",
+        "cage d'oiseaux",
+        "4 chambres",
+        "2 chambres amis"
+      ],
+      "propriétaire": {
+        "image": "https://example.com/owner1.jpg",
+        "lastname": "Dupont",
+        "firstname": "Jean",
+        "tel": "+1234567890",
+        "email": "jean.dupont@example.com",
+        "totalOffers": 5,
+        "totalStars": 4
+      },
+      "location_adresse": "123 Rue des Roses",
+      "location_city": "Villeurbanne",
+      "description": "Appartement lumineux avec vue sur parc, entièrement rénové.",
+      "longText": " universalmente riconosciuto che un lettore che osserva il layout di una pagina viene distratto dal contenuto testuale se questo è leggibile. Lo scopo dell’utilizzo del Lorem Ipsum è che offre una normale distribuzione delle lettere (al contrario di quanto avviene se si utilizzano brevi frasi ripetute, ad esempio “testo qui”), apparendo come un normale blocco di testo leggibile. Molti software di impaginazione e di web design utilizzano Lorem Ipsum come testo modello. Molte versioni del testo sono state prodotte negli anni, a volte casualmente, a volte di proposito (ad esempio inserendo passaggi ironici)."
+    },
+    {
+      "id": 2,
+      "cover_image_url": "https://images.pexels.com/photos/19899056/pexels-photo-19899056/free-photo-of-modern-interior-with-white-cupboards-and-black-chairs.jpeg?auto=compress&cs=tinysrgb&w=800",
+      "name": "Maison avec jardin et piscine",
+      "month_price": 2500,
+      "commodities": [
+        "2 douches",
+        "1 terrasse",
+        "1 niche pour chien",
+        "cage d'oiseaux",
+        "4 chambres",
+        "2 chambres amis"
+      ],
+      "propriétaire": {
+        "image": "https://example.com/owner2.jpg",
+        "lastname": "Smith",
+        "firstname": "Emma",
+        "tel": "+9876543210",
+        "email": "emma.smith@example.com",
+        "totalOffers": 8,
+        "totalStars": 5
+      },
+      "location_adresse": "456 Avenue des Lilas",
+      "location_city": "Paris",
+      "description": "Spacieuse maison familiale avec toutes commodités, idéale pour les vacances.",
+      "longText": " universalmente riconosciuto che un lettore che osserva il layout di una pagina viene distratto dal contenuto testuale se questo è leggibile. Lo scopo dell’utilizzo del Lorem Ipsum è che offre una normale distribuzione delle lettere (al contrario di quanto avviene se si utilizzano brevi frasi ripetute, ad esempio “testo qui”), apparendo come un normale blocco di testo leggibile. Molti software di impaginazione e di web design utilizzano Lorem Ipsum come testo modello. Molte versioni del testo sono state prodotte negli anni, a volte casualmente, a volte di proposito (ad esempio inserendo passaggi ironici)."
+    },
+      {
+        "id": 3,
+        "cover_image_url": "https://images.pexels.com/photos/280229/pexels-photo-280229.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Studio cosy au cœur de la ville",
+        "month_price": 800,
+        "commodities": [
+          "1 douche",
+          "1 coin cuisine",
+          "1 lit double",
+          "proche des transports"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner3.jpg",
+          "lastname": "Martin",
+          "firstname": "Sophie",
+          "tel": "+1234598760",
+          "email": "sophie.martin@example.com",
+          "totalOffers": 3,
+          "totalStars": 4
+        },
+        "location_adresse": "78 Rue Lafayette",
+        "location_city": "Lyon",
+        "description": "Studio idéal pour étudiants ou jeunes professionnels.",
+        "longText": "Il est universellement reconnu qu’un lecteur qui observe le layout d’une page est distrait par le contenu textuel lisible. L’objectif de l’utilisation du Lorem Ipsum est qu’il offre une distribution normale des lettres."
+      },
+      {
+        "id": 4,
+        "cover_image_url": "https://images.pexels.com/photos/2102587/pexels-photo-2102587.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Appartement avec terrasse panoramique",
+        "month_price": 1800,
+        "commodities": [
+          "2 douches",
+          "1 grande terrasse",
+          "3 chambres",
+          "vue imprenable sur la ville"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner4.jpg",
+          "lastname": "Dubois",
+          "firstname": "Pierre",
+          "tel": "+3214569870",
+          "email": "pierre.dubois@example.com",
+          "totalOffers": 6,
+          "totalStars": 4
+        },
+        "location_adresse": "12 Place des Arts",
+        "location_city": "Marseille",
+        "description": "Appartement moderne et lumineux, parfait pour familles.",
+        "longText": "De nombreuses versions du texte ont été créées au fil des années, parfois par accident, parfois volontairement, en y insérant des passages humoristiques."
+      },
+      {
+        "id": 5,
+        "cover_image_url": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Loft industriel rénové",
+        "month_price": 2000,
+        "commodities": [
+          "2 salles de bain",
+          "cuisine ouverte",
+          "espace bureau",
+          "design moderne"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner5.jpg",
+          "lastname": "Leclerc",
+          "firstname": "Marie",
+          "tel": "+9871236540",
+          "email": "marie.leclerc@example.com",
+          "totalOffers": 4,
+          "totalStars": 5
+        },
+        "location_adresse": "99 Quai du Commerce",
+        "location_city": "Bordeaux",
+        "description": "Loft tendance dans un quartier en plein essor.",
+        "longText": "Le Lorem Ipsum est utilisé comme texte modèle dans les logiciels de design et de mise en page pour simuler un contenu standardisé."
+      },
+      {
+        "id": 6,
+        "cover_image_url": "https://images.pexels.com/photos/262048/pexels-photo-262048.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Villa bord de mer",
+        "month_price": 3000,
+        "commodities": [
+          "4 chambres",
+          "piscine privée",
+          "accès plage",
+          "vue sur l’océan"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner6.jpg",
+          "lastname": "Morel",
+          "firstname": "Jacques",
+          "tel": "+4569871230",
+          "email": "jacques.morel@example.com",
+          "totalOffers": 7,
+          "totalStars": 5
+        },
+        "location_adresse": "5 Allée des Mouettes",
+        "location_city": "Nice",
+        "description": "Villa luxueuse avec prestations haut de gamme.",
+        "longText": "De nombreuses variations de Lorem Ipsum existent, mais la plupart ont été modifiées par l’ajout d’humour ou de mots aléatoires."
+      },
+      {
+        "id": 7,
+        "cover_image_url": "https://images.pexels.com/photos/1643388/pexels-photo-1643388.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Maison traditionnelle en campagne",
+        "month_price": 1500,
+        "commodities": [
+          "3 chambres",
+          "jardin privé",
+          "cheminée",
+          "calme absolu"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner7.jpg",
+          "lastname": "Bernard",
+          "firstname": "Luc",
+          "tel": "+3216549870",
+          "email": "luc.bernard@example.com",
+          "totalOffers": 2,
+          "totalStars": 4
+        },
+        "location_adresse": "27 Route de la Forêt",
+        "location_city": "Toulouse",
+        "description": "Maison charmante et confortable pour se ressourcer.",
+        "longText": "Il est universellement admis que Lorem Ipsum distrait moins qu’un vrai texte, permettant de se concentrer sur le design."
+      },
+      {
+        "id": 8,
+        "cover_image_url": "https://images.pexels.com/photos/2030118/pexels-photo-2030118.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Chalet montagnard tout confort",
+        "month_price": 2200,
+        "commodities": [
+          "3 chambres",
+          "sauna",
+          "cheminée",
+          "proche des pistes"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner8.jpg",
+          "lastname": "Roux",
+          "firstname": "Anne",
+          "tel": "+1237894560",
+          "email": "anne.roux@example.com",
+          "totalOffers": 3,
+          "totalStars": 5
+        },
+        "location_adresse": "10 Chemin des Neiges",
+        "location_city": "Grenoble",
+        "description": "Chalet spacieux, parfait pour des vacances d’hiver.",
+        "longText": "Le texte Lorem Ipsum est une norme de facto dans l’industrie du design et de l’impression."
+      },
+      {
+        "id": 9,
+        "cover_image_url": "https://images.pexels.com/photos/276671/pexels-photo-276671.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "name": "Penthouse avec vue panoramique",
+        "month_price": 4000,
+        "commodities": [
+          "4 chambres",
+          "terrasse avec jacuzzi",
+          "cuisine équipée",
+          "salon spacieux"
+        ],
+        "propriétaire": {
+          "image": "https://example.com/owner9.jpg",
+          "lastname": "Fischer",
+          "firstname": "Claire",
+          "tel": "+6547891230",
+          "email": "claire.fischer@example.com",
+          "totalOffers": 5,
+          "totalStars": 5
+        },
+        "location_adresse": "88 Boulevard Haussmann",
+        "location_city": "Paris",
+        "description": "Penthouse exceptionnel pour une expérience unique.",
+        "longText": "Lorem Ipsum reste le texte de référence dans la création de maquettes depuis plusieurs siècles."
+      }
+    
+    
+  ]

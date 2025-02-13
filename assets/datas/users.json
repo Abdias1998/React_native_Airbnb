@@ -1,0 +1,49 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Sophie Martin",
+      "searchCriteria": {
+        "budget": 800,
+        "rooms": 2,
+        "location": "Paris",
+        "moveInDate": "2024-02-01"
+      },
+      "contact": {
+        "email": "sophie.martin@email.com",
+        "phone": "0612345678"
+      },
+      "description": "Recherche appartement calme proche transports"
+    },
+    {
+      "id": 2,
+      "name": "Thomas Dubois",
+      "searchCriteria": {
+        "budget": 1200,
+        "rooms": 3,
+        "location": "Lyon",
+        "moveInDate": "2024-03-01"
+      },
+      "contact": {
+        "email": "thomas.dubois@email.com",
+        "phone": "0623456789"
+      },
+      "description": "Cherche appartement familial avec balcon"
+    },
+    {
+      "id": 3,
+      "name": "Emma Bernard",
+      "searchCriteria": {
+        "budget": 650,
+        "rooms": 1,
+        "location": "Marseille",
+        "moveInDate": "2024-02-15"
+      },
+      "contact": {
+        "email": "emma.bernard@email.com",
+        "phone": "0634567890"
+      },
+      "description": "Étudiante cherche studio proche université"
+    }
+  ]
+}
